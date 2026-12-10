@@ -30,7 +30,7 @@ step back, looks at what templates can do and what uses they are put to, and
 redesign them? Can templates be powerful, aesthetically pleasing, easy to
 explain and straightforward to implement?
 This article takes a look at an alternative design of templates in the D
-Programming Language [1].
+Programming Language $(RELATIVE_LINK2 references, [1]).
 )
 
 $(H2 $(LNAME2 similarities, Similarities))
@@ -608,7 +608,7 @@ computed at compile time, they only need to be accurate.
 
 $(P
 Much more complex templates can be built, for example, Don Clugston
-has written a template to compute &pi; at compile time. [2]
+has written a template to compute &pi; at compile time. $(RELATIVE_LINK2 references, [2])
 )
 
 $(P Again, we can just do this with a function that can be executed
@@ -682,13 +682,13 @@ $(H2 $(LNAME2 regular-expression-compiler, Regular Expression Compiler))
 $(P
 How do D templates fare with something much more significant, like
 a regular expression compiler? Eric Niebler has written one for C++
-that relies on expression templates. [4]
+that relies on expression templates. $(RELATIVE_LINK2 references, [4])
 The problem with using expression templates is that one is restricted
 to using only C++ operator syntax and precedence.
 Hence, regular expressions using expression templates don't look like
 regular expressions, they look like C++ expressions.
 Eric Anderton has written one for D that relies on the ability of
-templates to parse strings. [5]
+templates to parse strings. $(RELATIVE_LINK2 references, [5])
 This means that, within the strings, one can use the expected regular
 expression grammar and operators.
 )
