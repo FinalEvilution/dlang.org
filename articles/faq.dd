@@ -192,9 +192,10 @@ $(ITEM gdc, Is there a GNU version of D?)
 
 $(ITEM backend, How do I write my own D compiler for CPU X?)
 
-        $(P Burton Radons has written a
-        $(LINK2 http://www.opend.org/dli/DLinux.html, back end).
-        You can use as a guide.
+        $(P You can see Walter Bright's talk
+        $(HTTPS dconf.org/2025/#walterb, My Crazy Plan to Implement an AArch64 Code Generator)
+        as an introduction.
+        Walter's talk $(HTTPS dconf.org/2024/#walterb, The Black Art of Code Generation) may also be of interest.
         )
 
 $(ITEM gui, Where can I get a GUI library for D?)
