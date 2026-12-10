@@ -42,10 +42,10 @@ $(H2 D 2.0 FAQ)
 $(H2 General D FAQ)
 
         $(UL
-        $(LI $(LINK2 $(ROOT_DIR)comparison.html, What does D have that C++ doesn't?))
+        $(LI $(DPLLINK comparison.html, What does D have that C++ doesn't?))
         $(ITEMR q1, Why the name D?)
         $(ITEMR q1_1, Could you change the name? D is kind of hard to search for on search engines.)
-        $(LI $(LINK2 http://dlang.org/download.html, Where can I get a D compiler?))
+        $(LI $(DPLLINK download.html, Where can I get a D compiler?))
         $(ITEMR q1_2, Is there linux port of D?)
         $(ITEMR gdc, Is there a GNU version of D?)
         $(ITEMR backend, How do I write my own D compiler for CPU X?)
@@ -225,13 +225,13 @@ $(ITEM q4, Why is printf in D?)
 
 $(ITEM q5, Is D open source?)
 
-    $(P The $(LINK2 http://dlang.org/download.html, $(B dmd)) D
+    $(P The $(DPLLINK download.html, $(B dmd)) D
     compiler and the runtime library are completely open source using
     the $(HTTPS boost.org/LICENSE_1_0.txt, Boost License 1.0).
     All development takes place publicly on
     $(HTTPS github.com/dlang, github).
-    There are also the $(LINK2 http://dlang.org/download.html, $(B gdc))
-    and the $(LINK2 http://dlang.org/download.html, $(B ldc)) D compilers
+    There are also the $(DPLLINK download.html, $(B gdc))
+    and the $(DPLLINK download.html, $(B ldc)) D compilers
     who come with the GCC- or LLVM-backend and the DMD front end.
     )
 
