@@ -11,8 +11,8 @@ $(D_S $(TITLE),
     $(P String processing is a daily routine that most applications have to deal with in a one way or another.
     It should come as no surprise that many programming languages have standard libraries equipped
     with a variety of specialized functions for common string manipulation needs.
-    The D programming language standard library among others offers a nice assortment in $(STD string),
-     as well as generic functions  from $(STD algorithm) that work with strings.
+    The D programming language standard library among others offers a nice assortment in $(MREF std, string),
+     as well as generic functions  from $(MREF std, algorithm) that work with strings.
     Still no amount of fixed functionality could cover all needs, as naturally flexible text data
     needs flexible solutions.
     )
@@ -23,7 +23,7 @@ $(D_S $(TITLE),
      imply $(B faster processing) or having more features. It's just a matter of providing
      $(B convenient and friendly syntax) for typical operations, and integrating it well.
     )
-    $(P The D programming language provides a standard library module $(STD regex).
+    $(P The D programming language provides a standard library module $(MREF std, regex).
      Being a highly expressive systems language, D allows regexes to be $(I implemented efficiently)
      within the language itself, yet have good level of readability and usability.
      And there a few things a pure D implementation brings to the table that are completely unbelievable
@@ -123,7 +123,7 @@ $(D_S $(TITLE),
         writeln(item);  // will show lines: Ranges, R, s
     ---
     )
-    $(P By playing by the rules $(STD regex) gets some nice benefits in interaction with other modules e.g.
+    $(P By playing by the rules $(MREF std, regex) gets some nice benefits in interaction with other modules e.g.
     this is how one could count non-empty lines in a text buffer:
     )
     ---
@@ -136,7 +136,7 @@ $(D_S $(TITLE),
     A seasoned regex user catches instantly that Unicode properties are supported with perl-style \p{xxx},
     to spice that all of Scripts and Blocks are supported as well. Let us duly note that \P{xxx} means not
     having an xxx property, i.e. here not a white space character. Unicode is a vital subject to know, and it won't suffice
-    to try to cover it here. For details see the accessible $(STD uni) documentation and level 1 of conformance
+    to try to cover it here. For details see the accessible $(MREF std, uni) documentation and level 1 of conformance
     as per Unicode standard  $(HTTPS Unicode.org/reports/tr18/, UTS 18).
     )
 
@@ -170,7 +170,7 @@ $(H3 $(LNAME2 replacing, Replacing))
     The $(D \$1), $(D \$2), $(D \$3) are substituted with the content of sub-expressions.
     Aside from referencing sub-matches, one can include the whole part of input preceding the match via $(D $\`) and `$'` for the content following right after the match.
     )
-    $(P Now let's aim for something bigger, this time to show that $(STD regex) can do things that
+    $(P Now let's aim for something bigger, this time to show that $(MREF std, regex) can do things that
     are unattainable by classic textual substitution alone. Imagine you want to translate a web shop catalog so
     that it displays prices in your currency. Yes, one can use calculator or estimate it in his/her head,
     given the current ratio.  Being programmers we can do better, so let's wrap up a simple program that
@@ -309,7 +309,7 @@ $(H3 $(LNAME2 replacing, Replacing))
     that underline the elegance and flexibility of this library solution.
     The good thing is not only that the API is natural, but it also follows established
     standards and integrates well with the rest of Phobos.
-    Putting its major features together, $(STD regex) is:
+    Putting its major features together, $(MREF std, regex) is:
     )
      $(UL
      $(LI Fully Unicode-aware, qualifies to standard full level 1 Unicode support)
@@ -328,6 +328,5 @@ $(H3 $(LNAME2 replacing, Replacing))
 )
 Macros:
 DOLLAR = $
-STD = $(LINK2 /phobos/std_$0.html, std.$0)
 SUBNAV=$(SUBNAV_ARTICLES)
 TITLE=Regular Expressions
