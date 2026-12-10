@@ -1103,8 +1103,8 @@ if (memcmp(&amp;h,&amp;HANDLE_INIT,sizeof(Handle)) != 0)
 $(H4 The D Way)
 
     D has powerful metaprogramming abilities which allow it to implement
-    $(D typedef) as a library feature. Simply import `std.typecons` and
-    use the `Typedef` template:
+    $(D typedef) as a library feature. Simply import $(MREF std,typecons) and
+    use the $(REF_SHORT Typedef, std,typecons) template:
 
 -----------------------------
 import std.typecons;
