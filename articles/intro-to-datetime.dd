@@ -673,12 +673,7 @@ int dateFromNthWeekdayOfMonth(int year, Month month,
 --------------------
               ))
         $(TR $(TD $(D daysInMonth))
-             $(TD $(SYSTIME).$(D endOfMonthDay); Actually, this name is overly
-                  easy to confuse with $(D endOfMonth) - which returns a
-                  $(SYSTIME) of the last day of the month. I will probably
-                  rename this to $(D daysInMonth). But if I do, it won't be
-                  until the next release (2.054), and this name will be around
-                  until it's gone through the full deprecation cycle.))
+             $(TD $(REF_SHORT SysTime.daysInMonth, std,datetime,systime)))
         $(TR $(TD $(D UTCtoString))
              $(TD There is no equivalent. You could probably parse and recombine
                   $(REF ctime, core,stdc,time) and
