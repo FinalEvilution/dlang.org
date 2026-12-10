@@ -3,7 +3,7 @@ Ddoc
 $(D_S Templates Revisited,
 
 <center>
-$(I by Walter Bright, $(LINK http://www.digitalmars.com/d))
+$(I by Walter Bright, $(HTTPS www.digitalmars.com))
 
 <br>
 <br>
