@@ -14,7 +14,7 @@ $(HEADERNAV_TOC)
         can do.)
 
         $(P Digital Mars C++ adds
-        <a href="http://digitalmars.com/ctg/contract.html">extensions to C++</a>
+        $(HTTPS digitalmars.com/ctg/contract.html, extensions to C++)
         to support Contracts, but they are not covered here because they are not
         part of standard C++ and are not supported by any other C++ compiler.)
 

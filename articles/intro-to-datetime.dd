@@ -37,7 +37,7 @@ $(D_S $(TITLE),
 
     $(P $(STD_DATETIME), on the other hand, is very much an object-oriented
         solution, and it's not C-based at all. Rather, its API is based on
-        $(HTTP www.boost.org/doc/libs/release/doc/html/date_time.html, Boost)'s
+        $(HTTPS www.boost.org/doc/libs/release/doc/html/date_time.html, Boost)'s
         types for handling dates and times (though they're far from identical).
         So, it's a bit of a paradigm shift to move from $(STD_DATE) to
         $(STD_DATETIME). Don't expect much to be the same between the two.

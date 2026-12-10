@@ -9,8 +9,8 @@ $(D_S $(TITLE),
 
         * $(DDLINK articles/const-faq, const(FAQ), const(FAQ)) for `const` and `immutable`.
         * $(HTTPS wiki.dlang.org/D_FAQ, The D wiki FAQ page)
-        * $(LINK2 http://www.digitalmars.com/d/1.0/faq.html, D 1.0 FAQ)
-        * $(LINK2 http://www.digitalmars.com/faq.html, C++ FAQ)
+        * $(HTTPS www.digitalmars.com/d/1.0/faq.html, D 1.0 FAQ)
+        * $(HTTPS www.digitalmars.com/faq.html, C++ FAQ)
 
 $(H2 D 2.0 FAQ)
 
@@ -213,12 +213,12 @@ $(ITEM ide, Where can I get an IDE for D?)
 
 $(ITEM q4, Why is printf in D?)
 
-        $(P $(LINK2 http://www.digitalmars.com/rtl/stdio.html#printf, printf)
+        $(P $(HTTPS www.digitalmars.com/rtl/stdio.html#printf, printf)
         is not part of D, it is part of C's standard
         runtime library which is accessible from D.
         D's standard runtime library has
         $(REF writef, std,stdio)
-        which is as powerful as $(LINK2 http://www.digitalmars.com/rtl/stdio.html#printf, printf)
+        which is as powerful as $(HTTPS www.digitalmars.com/rtl/stdio.html#printf, printf)
         but is much easier to use.
         )
 
@@ -227,9 +227,9 @@ $(ITEM q5, Is D open source?)
 
     $(P The $(LINK2 http://dlang.org/download.html, $(B dmd)) D
     compiler and the runtime library are completely open source using
-    the $(LINK2 http://boost.org/LICENSE_1_0.txt, Boost License 1.0).
+    the $(HTTPS boost.org/LICENSE_1_0.txt, Boost License 1.0).
     All development takes place publicly on
-    $(LINK2 https://github.com/dlang, github).
+    $(HTTPS github.com/dlang, github).
     There are also the $(LINK2 http://dlang.org/download.html, $(B gdc))
     and the $(LINK2 http://dlang.org/download.html, $(B ldc)) D compilers
     who come with the GCC- or LLVM-backend and the DMD front end.
@@ -239,7 +239,7 @@ $(ITEM q5_2, Why does the standard library use the boost license? Why not public
 
     $(P Although most jurisdictions use the concept of Public Domain, some
     (eg, Japan) do not.
-    The $(LINK2 http://boost.org/LICENSE_1_0.txt, Boost License)
+    The $(HTTPS boost.org/LICENSE_1_0.txt, Boost License)
     avoids this problem. It was chosen because, unlike almost all other open
     source licenses, it does not demand that the license text be included on
     distributions in binary form.
@@ -534,7 +534,7 @@ $(ITEM omf, Can I link in C object files created with another compiler?)
         interface. The linkable part of this is called an "import library", and
         Microsoft COFF format import libraries can be successfully converted to
         DMD OMF using the
-        <a href="http://www.digitalmars.com/ctg/coff2omf.html">coff2omf</a>
+        $(HTTPS www.digitalmars.com/ctg/coff2omf.html, coff2omf)
         tool.)
 
 $(ITEM regexp_literals, Why not support regular expression literals

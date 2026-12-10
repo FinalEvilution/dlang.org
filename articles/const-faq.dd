@@ -178,7 +178,7 @@ bar(f.length);
         )
 
         $(P Reference:
-        $(LINK2 http://www.linuxtopia.org/online_books/programming_books/thinking_in_c++/Chapter08_025.html, mutable: bitwise vs. logical const)
+        $(HTTPS www.linuxtopia.org/online_books/programming_books/thinking_in_c++/Chapter08_025.html, mutable: bitwise vs. logical const)
         )
 
 $(ITEM readonly, Why not use $(I readonly) to mean read only view?)
