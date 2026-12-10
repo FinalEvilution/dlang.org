@@ -1188,9 +1188,9 @@ template isSpecial(string pattern)
 $(H2 $(LNAME2 more-template-metaprogramming, More Template Metaprogramming))
 
     $(OL
-        $(LI Tomasz Stachowiak's compile time $(LINK2 http://h3.gd/ctrace/, raytracer).)
+        $(LI Tomasz Stachowiak's compile time $(HTTPS web.archive.org/web/20240330193047/http://h3.gd/ctrace/, raytracer).)
 
-        $(LI Don Clugston's compile time $(LINK2 http://www.99-bottles-of-beer.net/language-d-1212.html, 99 Bottles of Beer).)
+        $(LI Don Clugston's compile time $(HTTPS web.archive.org/web/20241213044442/http://www.99-bottles-of-beer.net/language-d-1212.html, 99 Bottles of Beer).)
     )
 
 $(H2 $(LNAME2 references, References))
@@ -1200,19 +1200,19 @@ $(H2 $(LNAME2 references, References))
         )
 
         $(P [2] Don Clugston's &pi; calculator, see
-        $(LINK http://trac.dsource.org/projects/ddl/browser/trunk/meta/demo/calcpi.d)
+        $(HTTPS www.dsource.org/projects/ddl/browser/trunk/meta/demo/calcpi.d)
         )
 
         $(P [3] Don Clugston's decimaldigit and itoa,
-        see $(LINK http://trac.dsource.org/projects/ddl/browser/trunk/meta/conv.d)
+        see $(HTTPS www.dsource.org/projects/ddl/browser/trunk/meta/conv.d)
         )
 
         $(P [4] Eric Niebler's Boost.Xpressive regular expression template
-        library is at $(LINK http://boost-sandbox.sourceforge.net/libs/xpressive/doc/html/index.html)
+        library is at $(HTTPS www.boost.org/doc/libs/latest/doc/html/xpressive.html)
         )
 
         $(P [5] Eric Anderton's Regular Expression template library
-        for D is at $(LINK http://trac.dsource.org/projects/ddl/browser/trunk/meta/regex.d)
+        for D is at $(HTTPS www.dsource.org/projects/ddl/browser/trunk/meta/regex.d)
         )
 
 $(H2 $(LNAME2 acknowledgments, Acknowledgements))

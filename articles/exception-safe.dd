@@ -422,7 +422,7 @@ $(H2 References:)
 
 $(OL
 
-$(LI $(LINK2 http://drdobbs.com/184403758,
+$(LI $(HTTPS web.archive.org/web/20250124034140/http://www.drdobbs.com/cpp/generic-change-the-way-you-write-excepti/184403758,
 Generic&lt;Programming&gt;: Change the Way You Write Exception-Safe Code Forever)
 by Andrei Alexandrescu and Petru Marginean
 
