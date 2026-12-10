@@ -11,7 +11,7 @@ $(DDLINK spec/unittest, Unit Tests, unit tests) and
 $(DDLINK spec/contracts, Contract Programming, contract programming).
 But there's the issue of how thoroughly the test suite tests
 the code.
-The $(LINK2 http://www.digitalmars.com/ctg/trace.html, profiler)
+The $(HTTPS www.digitalmars.com/ctg/trace.html, profiler)
 can give valuable information on which functions were called, and
 by whom. But to look inside a function, and determine which statements
 were executed and which were not, requires a code coverage analyzer.
@@ -59,7 +59,7 @@ the source code, they must include what is essentially a full-blown
 compiler front end for the same language. Not only is this an expensive
 proposition, it often winds up out of step with the various compiler
 vendors as their implementations change and as they evolve various extensions.
-($(LINK2 http://gcc.gnu.org/onlinedocs/gcc-3.0/gcc_8.html, gcov),
+($(HTTPS gcc.gnu.org/onlinedocs/gcc-3.0/gcc_8.html, gcov),
 the Gnu coverage analyzer is an exception as it is both free
 and is integrated into gcc.)
 )

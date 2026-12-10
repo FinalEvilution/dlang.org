@@ -137,7 +137,7 @@ $(D_S $(TITLE),
     to spice that all of Scripts and Blocks are supported as well. Let us duly note that \P{xxx} means not
     having an xxx property, i.e. here not a white space character. Unicode is a vital subject to know, and it won't suffice
     to try to cover it here. For details see the accessible $(STD uni) documentation and level 1 of conformance
-    as per Unicode standard  $(LINK2 http://Unicode.org/reports/tr18/, UTS 18).
+    as per Unicode standard  $(HTTPS Unicode.org/reports/tr18/, UTS 18).
     )
 
     $(P Another thing of importance is the option string - "m",  where m stands for multi-line mode.

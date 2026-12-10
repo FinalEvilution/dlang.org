@@ -301,7 +301,7 @@ foo!("a", 4)();   // error, no match
 $(H2 References)
 
         $(UL
-        $(LI $(LINK2 http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2006/n2081.pdf, Concepts (Revision 1))
+        $(LI $(HTTPS www.open-std.org/jtc1/sc22/wg21/docs/papers/2006/n2081.pdf, Concepts (Revision 1))
          by Douglas Gregor and Bjarne Stroustrup
         )
         )

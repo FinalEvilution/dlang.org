@@ -409,7 +409,7 @@ starting Dec 6, 2005.
 D implements the idea
 with a slightly modified syntax following its creator's experiments with the
 feature and useful
-$(LINK2 http://www.digitalmars.com/d/archives/digitalmars/D/34277.html, suggestions)
+$(HTTPS www.digitalmars.com/d/archives/digitalmars/D/34277.html, suggestions)
 from the D programmer community,
 especially Dawid Ciezarkiewicz and Chris Miller.
 )

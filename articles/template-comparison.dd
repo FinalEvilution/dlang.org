@@ -803,7 +803,7 @@ Foo&lt;Bar&lt;1&gt;&gt; x1; // $(ERROR)
 Foo&lt;Bar&lt;1&gt; &gt; x2;
 )
                 $(BR)$(B$(U C++11))$(BR)
-                Partially fixed by $(LINK2 http://www.open-std.org/JTC1/SC22/WG21/docs/papers/2005/n1757.html, Right Angle Brackets N1757)
+                Partially fixed by $(HTTPS www.open-std.org/JTC1/SC22/WG21/docs/papers/2005/n1757.html, Right Angle Brackets N1757)
             )
         )
 

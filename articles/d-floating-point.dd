@@ -314,7 +314,7 @@ $(LINK2 http://docs.sun.com/source/806-3568/ncg_goldberg.html,
 "What Every Computer Scientist Should Know About Floating-Point Arithmetic")
 )
 $(LI
-$(LINK2 http://www.cs.berkeley.edu/~wkahan/ieee754status/754story.html,
+$(HTTPS www.cs.berkeley.edu/~wkahan/ieee754status/754story.html,
 "An Interview with the Old Man of Floating-Point: Reminiscences elicited from William Kahan by Charles Severance")
 )
 $(LI
