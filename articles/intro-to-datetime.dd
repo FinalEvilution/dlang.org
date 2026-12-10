@@ -504,8 +504,8 @@ setTimes("yourfile.txt", sysTime, sysTime + dur!"msecs"(5));
          switch to using one of the string formats that $(STD_DATETIME)
          supports, or you're going to have to generate and parse the string
          format that you want yourself. In some cases, you should be able to
-         adjust the string that $(D core.stdc.time.ctime) gives you, and in
-         others, you may be able to use $(D toISOExtString) and adjust what
+         adjust the string that $(REF ctime, core,stdc,time) gives you, and in
+         others, you may be able to use $(REF_SHORT SysTime.toISOExtString, std,datetime,systime) and adjust what
          $(I it) gives you, but there's a decent chance that you're going to
          have to just create and parse the strings yourself using the various
          properties on $(SYSTIME). One major difference between the string
@@ -513,7 +513,7 @@ setTimes("yourfile.txt", sysTime, sysTime + dur!"msecs"(5));
          unlike $(STD_DATE), aside from Boost's simple strings, nothing in
          $(STD_DATETIME) prints the names of months or weekdays, because that
          poses a localization issue. So, unless you're using
-         $(D core.stdc.time.ctime) to get those values, you're going to have
+         $(REF ctime, core,stdc,time) to get those values, you're going to have
          to create the names yourself.)
 
      $(P Now, if you were doing anything with time zones with $(STD_DATE), odds
@@ -582,21 +582,21 @@ immutable tzWithoutDST = new SimpleTimeZone(utcOffset);
         $(TR $(TD $(D Date))
              $(TD $(SYSTIME)))
         $(TR $(TD $(D Date).$(D year))
-             $(TD $(SYSTIME).$(D year)))
+             $(TD $(REF_SHORT SysTime.year, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D month))
-             $(TD $(SYSTIME).$(D month)))
+             $(TD $(REF_SHORT SysTime.month, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D day))
-             $(TD $(SYSTIME).$(D day)))
+             $(TD $(REF_SHORT SysTime.day, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D hour))
-             $(TD $(SYSTIME).$(D hour)))
+             $(TD $(REF_SHORT SysTime.hour, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D minute))
-             $(TD $(SYSTIME).$(D minute)))
+             $(TD $(REF_SHORT SysTime.minute, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D second))
-             $(TD $(SYSTIME).$(D second)))
+             $(TD $(REF_SHORT SysTime.second, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D ms))
-             $(TD $(SYSTIME).$(D fracSec.msecs)))
+             $(TD $(REF_SHORT SysTime.fracSecs, std,datetime,systime)))
         $(TR $(TD $(D Date).$(D weekday))
-             $(TD $(SYSTIME).$(D dayOfWeek) - but note that the values are off
+             $(TD $(REF_SHORT SysTime.dayOfWeek, std,datetime,systime) - but note that the values are off
                   by 1.))
         $(TR $(TD $(D Date).$(D tzcorrection))
              $(TD
@@ -609,38 +609,38 @@ However, it looks like $(D tzcorrection) is broken, so you're probably not using
 it in your code anyway.
               ))
         $(TR $(TD $(D Date).$(D parse))
-             $(TD $(SYSTIME).$(D fromISOString),
-                  $(SYSTIME).$(D fromISOExtString), and
-                  $(SYSTIME).$(D fromSimpleString), but the formats of the
+             $(TD $(REF_SHORT SysTime.fromISOString, std,datetime,systime),
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime), and
+                  $(REF_SHORT SysTime.fromSimpleString, std,datetime,systime), but the formats of the
                   strings differ from what $(D std.date.Date).$(D parse)
                   accepts.))
         $(TR $(TD $(D ticksPerSecond))
              $(TD There is no equivalent. It's only relevant to $(D d_time).))
         $(TR $(TD $(D toISO8601YearWeek))
-             $(TD $(SYSTIME).$(D isoWeek)))
+             $(TD $(REF_SHORT SysTime.isoWeek, std,datetime,systime)))
         $(TR $(TD $(D hourFromTime))
-             $(TD $(SYSTIME).$(D hour)))
+             $(TD $(REF_SHORT SysTime.hour, std,datetime,systime)))
         $(TR $(TD $(D minFromTime))
-             $(TD $(SYSTIME).$(D minute)))
+             $(TD $(REF_SHORT SysTime.minute, std,datetime,systime)))
         $(TR $(TD $(D secFromTime))
-             $(TD $(SYSTIME).$(D second)))
+             $(TD $(REF_SHORT SysTime.second, std,datetime,systime)))
         $(TR $(TD $(D daysInYear))
-             $(TD $(D sysTime.isLeapYear ? 366 : 365)))
+             $(TD $(REF_SHORT SysTime.isLeapYear, std,datetime,systime) $(D ? 366 : 365)))
         $(TR $(TD $(D dayFromYear))
              $(TD $(D (sysTime - SysTime(Date(1970, 1, 1), UTC())).total!"days"())))
         $(TR $(TD $(D yearFromTime))
-             $(TD $(SYSTIME).$(D year)))
+             $(TD $(REF_SHORT SysTime.year, std,datetime,systime)))
         $(TR $(TD $(D inLeapYear))
-             $(TD $(SYSTIME).$(D isLeapYear)))
+             $(TD $(REF_SHORT SysTime.isLeapYear, std,datetime,systime)))
         $(TR $(TD $(D monthFromTime))
-             $(TD $(SYSTIME).$(D month) - but note that the values are off by
+             $(TD $(REF_SHORT SysTime.month, std,datetime,systime) - but note that the values are off by
                   1.))
         $(TR $(TD $(D dateFromTime))
-             $(TD $(SYSTIME).$(D day)))
+             $(TD $(REF_SHORT SysTime.day, std,datetime,systime)))
         $(TR $(TD $(D weekDay))
-             $(TD $(SYSTIME).$(D dayOfWeek)))
+             $(TD $(REF_SHORT SysTime.dayOfWeek, std,datetime,systime)))
         $(TR $(TD $(D UTCtoLocalTime))
-             $(TD $(SYSTIME).$(D toUTC)))
+             $(TD $(REF_SHORT SysTime.toUTC, std,datetime,systime)))
         $(TR $(TD $(D dateFromNthWeekdayOfMonth))
              $(TD
 --------------------
@@ -681,35 +681,35 @@ int dateFromNthWeekdayOfMonth(int year, Month month,
                   until it's gone through the full deprecation cycle.))
         $(TR $(TD $(D UTCtoString))
              $(TD There is no equivalent. You could probably parse and recombine
-                  $(D core.stdc.time.ctime) and
-                  $(SYSTIME).$(D toISOExtString) to create it though. However,
+                  $(REF ctime, core,stdc,time) and
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime) to create it though. However,
                   this function appears to be fairly buggy in the first place,
                   so odds are that your code isn't using it anyway.))
         $(TR $(TD $(D toUTCString))
              $(TD There is no equivalent. You could probably parse and recombine
-                  $(D core.stdc.time.ctime) and
-                  $(SYSTIME).$(D toISOExtString) to create it though.))
+                  $(REF ctime, core,stdc,time) and
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime) to create it though.))
         $(TR $(TD $(D toDateString))
              $(TD There is no equivalent. You could probably parse and recombine
-                  $(D core.stdc.time.ctime) and
-                  $(SYSTIME).$(D toISOExtString) to create it though. However,
+                  $(REF ctime, core,stdc,time) and
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime) to create it though. However,
                   this function appears to be fairly buggy in the first place,
                   so odds are that your code isn't using it anyway.))
         $(TR $(TD $(D toTimeString))
              $(TD There is no equivalent. You could probably parse and recombine
-                  $(D core.stdc.time.ctime) and
-                  $(SYSTIME).$(D toISOExtString) to create it though. However,
+                  $(REF ctime, core,stdc,time) and
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime) to create it though. However,
                   this function appears to be fairly buggy in the first place,
                   so odds are that your code isn't using it anyway.))
         $(TR $(TD $(D parse).$(D parse))
-             $(TD $(SYSTIME).$(D fromISOString),
-                  $(SYSTIME).$(D fromISOExtString), and
-                  $(SYSTIME).$(D fromSimpleString), but the formats of the
+             $(TD $(REF_SHORT SysTime.fromISOString, std,datetime,systime),
+                  $(REF_SHORT SysTime.fromISOExtString, std,datetime,systime), and
+                  $(REF_SHORT SysTime.fromSimpleString, std,datetime,systime), but the formats of the
                   strings differ from what $(D std.date.parse) accepts.))
         $(TR $(TD $(D getUTCtime))
              $(TD $(D Clock.currTime(UTC())) if you want the $(SYSTIME) to have
                   its time zone be $(UTC). More likely though, you'll just use
-                  $(D Clock.currTime()). Its internal time is in UTC
+                  $(REF_SHORT Clock.currTime, std,datetime,systime). Its internal time is in UTC
                   regardless.))
         $(TR $(TD $(D DosFileTime))
              $(TD $(REF_SHORT DosFileTime, std,datetime,systime)))

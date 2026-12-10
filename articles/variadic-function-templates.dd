@@ -126,7 +126,7 @@ $(H3 The D Look Ma No Templates Solution)
 
         $(P The current best practice, e.g. as espoused by the standard library, favours
         the variadic template solution. However, if the template solution is not practical, D provides a runtime solution
-        utilizing the $(D TypeInfo) system (An example is shown below). There is a lexical similarity with the
+        utilizing the $(REF1 TypeInfo, object) system (An example is shown below). There is a lexical similarity with the
         non-template variadic functions provided by C and C++ ($(D va_list)), however the solution D provides is
         typesafe whereas the aforementioned alternative is not.
         )
