@@ -296,8 +296,8 @@ $(H2 Acknowledgements)
     $(P I gratefully acknowledge the inspiration and assistance
     of Andrei Alexandrescu, Bartosz Milewski, and David Held.
     The D community helped a lot with much constructive
-    criticism, such as the thread starting with
-    Tomasz Stachowiak in $(NG_digitalmars_D 41633).
+    criticism, such as $(HTTPS forum.dlang.org/thread/ecffhd$(DOLLAR)2q5l$(DOLLAR)1@digitaldaemon.com, this thread) starting with
+    Tomasz Stachowiak.
     )
 
 )
@@ -305,5 +305,3 @@ $(H2 Acknowledgements)
 Macros:
     TITLE=Lazy Evaluation Of Function Arguments
     SUBNAV=$(SUBNAV_ARTICLES)
-
-    NG_digitalmars_D = <a href="http://www.digitalmars.com/pnews/read.php?server=news.digitalmars.com$(AMP)group=digitalmars.D$(AMP)artnum=$0">D/$0</a>
